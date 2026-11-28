@@ -336,21 +336,6 @@ Current implemented foundation:
 
 MIT License — see `LICENSE`.
 
-## 👨‍💻 Author
-
-**Anderson Martinez Virviescas**
-
-Network Administrator | Network Automation | NetDevOps | DevNet | Linux | Infrastructure Automation | Firewall Administrator
-
-GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
-
----
-
-> Automate the network. Automate the firewall. Automate the application delivery infrastructure.
-
-
----
-
 ## 🧭 Current repository scope
 
 Containerized automation workspace for F5, A10 and NetScaler load-balancer platforms.
