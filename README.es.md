@@ -347,3 +347,17 @@ GitHub: [@andersonmavi30](https://github.com/andersonmavi30)
 ---
 
 > Automate the network. Automate the firewall. Automate the application delivery infrastructure.
+
+
+---
+
+## 🧭 Alcance actual del repositorio
+
+Espacio de automatización contenerizado para plataformas de balanceo F5, A10 y NetScaler.
+
+Este README se mantiene alineado con la implementación y la estructura documental actual del repositorio. Las contribuciones, experimentos y mejoras deben conservar la reproducibilidad, la seguridad y una intención operativa clara.
+
+## ✍️ Autor
+
+**Anderson Martinez Virviescas**  
+*Network Administrator | Firewall Administrator | Linux Administrator | NetDevOps - Network Automation Specialist*
